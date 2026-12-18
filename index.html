@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Junjie He — Academic Homepage</title>
+  <meta name="description" content="Junjie He — Ph.D. Student in Robotics and Autonomous Systems at HKUST(GZ). Research in VLA, World Models, MLLMs, and 3D Vision." />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Junjie He — Academic Homepage" />
+  <meta property="og:description" content="Ph.D. Student in Robotics and Autonomous Systems at HKUST(GZ). Research in VLA, World Models, and MLLMs." />
+
+  <!-- Minimalist Typography: Source Serif 4 (Name) + Inter (Body) + JetBrains Mono (Dates/Tags) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="css/style.css" />
+  <script>
+    // Prevent theme flash on initial load (defaults to clean light mode)
+    (function () {
+      const saved = localStorage.getItem("theme");
+      if (saved === "dark") {
+        document.documentElement.setAttribute("data-theme", "dark");
+      }
+    })();
+  </script>
+</head>
+<body>
+  <!-- Subtle Sticky Navigation -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="#top" id="nav-brand"></a>
+      <nav class="site-nav" aria-label="Primary Navigation">
+        <a href="#about">About</a>
+        <a href="#news">News</a>
+        <a href="#publications">Publications</a>
+        <a href="#projects">Research</a>
+        <a href="#experience">Experience</a>
+        <a href="#honors">Honors</a>
+        <button
+          type="button"
+          class="theme-toggle"
+          id="theme-toggle"
+          aria-label="Toggle color theme"
+          title="Toggle light/dark theme"
+        >
+          <svg class="icon-sun" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Hero / About Section -->
+    <section id="about" class="section hero-section">
+      <div class="hero-grid">
+        <div class="hero-content">
+          <h1 class="author-name" id="profile-name"></h1>
+          <p class="author-role" id="profile-role"></p>
+          <p class="author-affiliation" id="profile-affiliation"></p>
+
+          <div class="bio" id="profile-bio"></div>
+
+          <div class="research-interests" id="research-interests"></div>
+
+          <div class="social-links" id="social-links" aria-label="Profile links"></div>
+        </div>
+
+        <div class="hero-media">
+          <img
+            id="profile-avatar"
+            class="avatar"
+            src="assets/avatar.jpg"
+            alt="Junjie He portrait"
+            width="168"
+            height="168"
+          />
+        </div>
+      </div>
+    </section>
+
+    <!-- News Section -->
+    <section id="news" class="section">
+      <div class="section-header">
+        <h2>News</h2>
+        <button type="button" class="text-btn hidden" id="news-toggle"></button>
+      </div>
+      <ul class="news-list" id="news-list"></ul>
+    </section>
+
+    <!-- Publications Section -->
+    <section id="publications" class="section">
+      <div class="section-header">
+        <div>
+          <h2>Publications</h2>
+          <p class="section-note" id="pub-note"></p>
+        </div>
+        <div class="filter-tabs" role="tablist" aria-label="Filter publications" id="pub-filters">
+          <button type="button" class="filter-tab active" data-filter="selected" role="tab" aria-selected="true">Selected</button>
+          <button type="button" class="filter-tab" data-filter="all" role="tab" aria-selected="false">All</button>
+        </div>
+      </div>
+      <div class="pub-placeholder hidden" id="pub-placeholder"></div>
+      <ol class="pub-list" id="pub-list"></ol>
+    </section>
+
+    <!-- Research & Competition Projects Section -->
+    <section id="projects" class="section">
+      <div class="section-header">
+        <h2>Research &amp; Projects</h2>
+      </div>
+      <div class="project-grid" id="project-grid"></div>
+    </section>
+
+    <!-- Education & Experience Section -->
+    <section id="experience" class="section">
+      <div class="section-header">
+        <h2>Education &amp; Experience</h2>
+      </div>
+      <div class="timeline-group">
+        <h3 class="subsection-title">Education</h3>
+        <ul class="timeline-list" id="education-list"></ul>
+      </div>
+      <div class="timeline-group" id="experience-wrapper">
+        <h3 class="subsection-title">Research &amp; Industry Experience</h3>
+        <ul class="timeline-list" id="experience-list"></ul>
+      </div>
+    </section>
+
+    <!-- Honors & Skills Section -->
+    <section id="honors" class="section">
+      <div class="section-header">
+        <h2>Honors &amp; Skills</h2>
+      </div>
+      <div class="misc-grid">
+        <div id="honors-col">
+          <h3 class="subsection-title">Honors &amp; Awards</h3>
+          <ul class="compact-list" id="honors-list"></ul>
+        </div>
+        <div id="skills-col">
+          <h3 class="subsection-title">Technical Skills</h3>
+          <dl class="skills-list" id="skills-list"></dl>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p id="footer-copyright"></p>
+      <p id="footer-updated"></p>
+    </div>
+  </footer>
+
+  <!-- Centralized Data + Minimal Renderer (works both on GitHub Pages and local file://) -->
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
