@@ -15,15 +15,14 @@ window.SITE_DATA = {
     email: "jhe724@connect.hkust-gz.edu.cn",
     bio: [
       'I am a Ph.D. student in Robotics and Autonomous Systems at <a href="https://www.hkust-gz.edu.cn/" target="_blank" rel="noopener">The Hong Kong University of Science and Technology (Guangzhou)</a>, supervised by Prof. Haoang Li. Previously, I received my Master\'s degree in Electronic Information from the College of Artificial Intelligence at <a href="https://www.xjtu.edu.cn/" target="_blank" rel="noopener">Xi\'an Jiaotong University</a> (top 3%) and my Bachelor\'s degree in Automation from <a href="https://www.gdut.edu.cn/" target="_blank" rel="noopener">Guangdong University of Technology</a> (top 5%).',
-      "My current research focuses on <strong>Vision-Language-Action (VLA) models</strong>, <strong>World Models</strong>, and <strong>Multimodal Large Language Models (MLLMs)</strong> for embodied intelligence. Previously, I also worked extensively on 3D reconstruction, 3D Gaussian Splatting, and multi-sensor robotic SLAM, including collaborations with HKU MARS Lab and algorithm internships at Meituan and SenseTime.",
-      "I welcome discussions and collaborations on embodied AI, multimodal reasoning, and 3D vision—feel free to reach out via email.",
+      "My current research focuses on <strong>embodied pre-training grounded in general intelligence</strong>—building upon general-purpose foundation models to enable scalable embodied perception, reasoning, and control. Previously, I also worked extensively on 3D reconstruction, 3D Gaussian Splatting, and multi-sensor robotic SLAM, including collaborations with HKU MARS Lab and algorithm internships at Meituan and SenseTime.",
+      "I welcome discussions and collaborations on embodied pre-training, foundation models, and robotics—feel free to reach out via email.",
     ],
     interests: [
-      "Vision-Language-Action (VLA)",
+      "Embodied Pre-training",
+      "General-Purpose Foundation Models",
+      "VLA",
       "World Models",
-      "MLLMs",
-      "3D Reconstruction",
-      "Robotic SLAM",
     ],
     socials: [
       { label: "Email", type: "email", value: "jhe724@connect.hkust-gz.edu.cn" },
@@ -39,7 +38,7 @@ window.SITE_DATA = {
     items: [
       {
         date: "2026-02",
-        text: "Started my Ph.D. in Robotics and Autonomous Systems at <strong>HKUST(GZ)</strong>, focusing on VLA, World Models, and MLLMs.",
+        text: "Started my Ph.D. in Robotics and Autonomous Systems at <strong>HKUST(GZ)</strong>, focusing on embodied pre-training grounded in general intelligence.",
       },
       {
         date: "2025-06",
@@ -135,7 +134,7 @@ window.SITE_DATA = {
     {
       org: "The Hong Kong University of Science and Technology (Guangzhou)",
       role: "Ph.D. in Robotics and Autonomous Systems",
-      detail: "Research Interests: VLA, World Model, MLLM · Supervised by Prof. Haoang Li",
+      detail: "Research Focus: Embodied Pre-training Grounded in General Intelligence · Supervised by Prof. Haoang Li",
       period: "Spring 2026 – Sep 2029",
       location: "Guangzhou, China",
     },
@@ -205,7 +204,7 @@ window.SITE_DATA = {
     },
     {
       label: "Research Areas",
-      value: "VLA, World Models, MLLMs, 3D Gaussian Splatting, Robotic SLAM",
+      value: "Embodied Pre-training, General-Purpose Foundation Models, VLA, World Models, 3D Vision & SLAM",
     },
     { label: "English", value: "IELTS 6.5 (6.0)" },
   ],
