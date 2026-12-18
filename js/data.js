@@ -73,7 +73,14 @@ window.SITE_DATA = {
     {
       title:
         "EvoMem-VLA: State-Evolution Memory for Long-Horizon Robot Manipulation",
-      authors: ["Yuheng Na*", "Zhide Zhong*", "Junjie He*", "Junfeng Li*", "et al."],
+      authors: [
+        "Yuheng Na*",
+        "Zhide Zhong*",
+        "Junjie He*",
+        "Junfeng Li*",
+        "Haodong Yan",
+        "et al.",
+      ],
       url: "https://yuhengna.github.io/EvoMem-VLA/",
       meta: "arXiv 2026 · Oct. 2026",
       description:
@@ -93,7 +100,14 @@ window.SITE_DATA = {
     {
       title:
         "DyPES-VLA: Learning Shared Dynamics Priors and Embodiment-Specific Control for Cross-Embodiment Manipulation",
-      authors: ["Junfeng Li*", "Junjie He*", "Zhide Zhong*", "Yangyang Zheng*", "et al."],
+      authors: [
+        "Junfeng Li*",
+        "Junjie He*",
+        "Zhide Zhong*",
+        "Yangyang Zheng*",
+        "Pingyue Sheng",
+        "et al.",
+      ],
       url: "https://livfour.github.io/DyPES-VLA_RELEASE/",
       meta: "arXiv 2026 · Aug. 2026",
       description:
@@ -113,7 +127,14 @@ window.SITE_DATA = {
     {
       title:
         "Robust-WAM: Bridging Generative Pretraining and Semantic Foresight in World-Action Models",
-      authors: ["Haodong Yan*", "Junfeng Li*", "Junjie He*", "et al."],
+      authors: [
+        "Haodong Yan*",
+        "Junfeng Li*",
+        "Junjie He*",
+        "Zhide Zhong",
+        "MingMing Yu",
+        "et al.",
+      ],
       url: "https://haodong-yan.github.io/robust-wam-project-page/",
       meta: "AAAI 2027 · Aug. 2026",
       description:
@@ -133,7 +154,14 @@ window.SITE_DATA = {
     {
       title:
         "MobileWAM: Bridging World Action Models to Mobile Manipulation with Chain-of-Foresight",
-      authors: ["Zehua Fan*", "Junjie He*", "Wenxuan Song*", "et al."],
+      authors: [
+        "Zehua Fan*",
+        "Junjie He*",
+        "Wenxuan Song*",
+        "Xi Wang",
+        "Wenqi Lyu",
+        "et al.",
+      ],
       url: "https://arxiv.org/abs/2608.04657",
       meta: "AAAI 2027 · Aug. 2026",
       description:
@@ -149,7 +177,14 @@ window.SITE_DATA = {
     {
       title:
         "DualCoT-VLA: Visual-Linguistic Chain of Thought via Parallel Reasoning for Vision-Language-Action Models",
-      authors: ["Zhide Zhong*", "Junfeng Li*", "Junjie He*", "et al."],
+      authors: [
+        "Zhide Zhong*",
+        "Junfeng Li*",
+        "Junjie He*",
+        "Haodong Yan",
+        "Xin Gong",
+        "et al.",
+      ],
       url: "https://livfour.github.io/DualCoT-VLA/",
       meta: "IROS 2026 · Dec. 2025 – Mar. 2026",
       description:
@@ -160,7 +195,14 @@ window.SITE_DATA = {
     {
       title:
         "SCSV: Spatial-Temporal Consistent Dynamic 3D Scene Generation from Sparse Views",
-      authors: ["Junfeng Li*", "Junjie He*", "Wenjie Liu*", "et al."],
+      authors: [
+        "Junfeng Li*",
+        "Junjie He*",
+        "Wenjie Liu*",
+        "Tianyu Huang",
+        "Shunbo Zhou",
+        "et al.",
+      ],
       url: "https://ieeexplore.ieee.org/document/11433509/",
       meta: "IEEE TIP · Feb. 2024 – Jul. 2025",
       description:
@@ -176,7 +218,13 @@ window.SITE_DATA = {
     {
       title:
         "LIV-GaussMap: LiDAR-Inertial-Visual Fusion for Real-Time 3D Radiance Field Map Rendering",
-      authors: ["Sheng Hong*", "Junjie He*", "Xinhu Zheng", "et al."],
+      authors: [
+        "Sheng Hong*",
+        "Junjie He*",
+        "Xinhu Zheng",
+        "Chunran Zheng",
+        "Shaojie Shen",
+      ],
       url: "https://ieeexplore.ieee.org/document/10529285/",
       meta: "IEEE RA-L 2024 · Aug. 2023 – Jan. 2024",
       description:
