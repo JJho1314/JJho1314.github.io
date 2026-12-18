@@ -15,15 +15,10 @@ window.SITE_DATA = {
     email: "jhe724@connect.hkust-gz.edu.cn",
     bio: [
       'I am a Ph.D. student in Robotics and Autonomous Systems at <a href="https://www.hkust-gz.edu.cn/" target="_blank" rel="noopener">The Hong Kong University of Science and Technology (Guangzhou)</a>, supervised by Prof. Haoang Li. Previously, I received my Master\'s degree in Electronic Information from the College of Artificial Intelligence at <a href="https://www.xjtu.edu.cn/" target="_blank" rel="noopener">Xi\'an Jiaotong University</a> (top 3%) and my Bachelor\'s degree in Automation from <a href="https://www.gdut.edu.cn/" target="_blank" rel="noopener">Guangdong University of Technology</a> (top 5%).',
-      "My current research focuses on <strong>embodied pre-training built upon generalist foundation models</strong>—transferring general-purpose multimodal intelligence to scalable robotic perception, reasoning, and control. Previously, I also worked extensively on 3D reconstruction, 3D Gaussian Splatting, and multi-sensor robotic SLAM, including collaborations with HKU MARS Lab and algorithm internships at Meituan and SenseTime.",
-      "I welcome discussions and collaborations on embodied pre-training, generalist foundation models, and robotics—feel free to reach out via email.",
+      "My current research focuses on <strong>Embodied Pre-training on Generalist Intelligence</strong>. Previously, I worked on 3D vision and autonomous driving.",
+      "I welcome discussions and collaborations on embodied pre-training, generalist intelligence, and robotics—feel free to reach out via email.",
     ],
-    interests: [
-      "Embodied Pre-training",
-      "Generalist Foundation Models",
-      "VLA",
-      "World Models",
-    ],
+    interests: ["LLM", "Embodied AI"],
     socials: [
       { label: "Email", type: "email", value: "jhe724@connect.hkust-gz.edu.cn" },
       { label: "Google Scholar", type: "scholar", url: "https://scholar.google.com/citations?user=XfI8K5MAAAAJ" },
@@ -41,7 +36,7 @@ window.SITE_DATA = {
       /*
       {
         date: "2026-02",
-        text: "Started my Ph.D. in Robotics and Autonomous Systems at <strong>HKUST(GZ)</strong>, focusing on embodied pre-training on generalist foundation models.",
+        text: "Started my Ph.D. in Robotics and Autonomous Systems at <strong>HKUST(GZ)</strong>, focusing on Embodied Pre-training on Generalist Intelligence.",
       },
       */
     ],
@@ -50,10 +45,9 @@ window.SITE_DATA = {
   publications: {
     note: "",
     selfName: "Junjie He",
-    // Displayed cleanly while `items` is empty; update the href with your Google Scholar URL
-    emptyMessage:
-      'For an up-to-date list of my publications, please visit my <a href="https://scholar.google.com/citations?user=XfI8K5MAAAAJ" target="_blank" rel="noopener noreferrer">Google Scholar</a> profile.',
-    // Keep empty for now. Whenever you want to list papers on the page, uncomment the template below:
+    // Leave both `emptyMessage` and `items` empty to hide the Publications section (and its nav link).
+    emptyMessage: "",
+    // Whenever you want to list papers on the page, uncomment the template below:
     items: [
       /*
       {
@@ -77,40 +71,132 @@ window.SITE_DATA = {
 
   projects: [
     {
-      title: "Visual-Linguistic Parallel Reasoning for VLA",
-      meta: "HKUST(GZ) · Supervised by Prof. Haoang Li · Dec. 2025 – Mar. 2026",
+      title:
+        "EvoMem-VLA: State-Evolution Memory for Long-Horizon Robot Manipulation",
+      url: "https://yuhengna.github.io/EvoMem-VLA/",
+      meta: "arXiv 2026 · Oct. 2026",
+      description:
+        "Constructed state-evolution memory via conditional delta tokenization to explicitly encode interaction-driven state changes across history, paired with task-adaptive subtask routing for long-horizon robot manipulation.",
+      tags: ["Long-Horizon Manipulation", "VLA", "Memory"],
+      links: [
+        {
+          label: "Project Page",
+          url: "https://yuhengna.github.io/EvoMem-VLA/",
+        },
+        {
+          label: "arXiv",
+          url: "https://arxiv.org/abs/2610.05418",
+        },
+      ],
+    },
+    {
+      title:
+        "DyPES-VLA: Learning Shared Dynamics Priors and Embodiment-Specific Control for Cross-Embodiment Manipulation",
+      url: "https://livfour.github.io/DyPES-VLA_RELEASE/",
+      meta: "arXiv 2026 · Aug. 2026",
+      description:
+        "Proposed a cross-embodiment VLA framework combining future-prediction shared dynamics priors with an embodiment-specific Mixture-of-Experts action head, enabling generalist manipulation directly in each robot's native action space.",
+      tags: ["Cross-Embodiment", "VLA", "MoE"],
+      links: [
+        {
+          label: "Project Page",
+          url: "https://livfour.github.io/DyPES-VLA_RELEASE/",
+        },
+        {
+          label: "arXiv",
+          url: "https://arxiv.org/abs/2608.06374",
+        },
+      ],
+    },
+    {
+      title:
+        "Robust-WAM: Bridging Generative Pretraining and Semantic Foresight in World-Action Models",
+      url: "https://haodong-yan.github.io/robust-wam-project-page/",
+      meta: "arXiv 2026 · Aug. 2026",
+      description:
+        "Proposed a lightweight alignment method bridging video generative pretraining with appearance-invariant semantic foresight in world-action models, improving robotic manipulation robustness under visual out-of-distribution shifts.",
+      tags: ["World-Action Models", "Embodied Pre-training", "OOD Robustness"],
+      links: [
+        {
+          label: "Project Page",
+          url: "https://haodong-yan.github.io/robust-wam-project-page/",
+        },
+        {
+          label: "GitHub",
+          url: "https://github.com/Haodong-Yan/Robust-WAM-release",
+        },
+      ],
+    },
+    {
+      title:
+        "MobileWAM: Bridging World Action Models to Mobile Manipulation with Chain-of-Foresight",
+      url: "https://arxiv.org/abs/2608.04657",
+      meta: "arXiv 2026 · Aug. 2026",
+      description:
+        "Introduced a mixture-of-transformers world action model for whole-body mobile manipulation, pairing a three-expert action head with Chain-of-Foresight supervision while maintaining policy-level inference cost.",
+      tags: ["World-Action Models", "Mobile Manipulation", "Chain-of-Foresight"],
+      links: [
+        {
+          label: "arXiv",
+          url: "https://arxiv.org/abs/2608.04657",
+        },
+      ],
+    },
+    {
+      title:
+        "DualCoT-VLA: Visual-Linguistic Chain of Thought via Parallel Reasoning for Vision-Language-Action Models",
+      url: "https://livfour.github.io/DualCoT-VLA/",
+      meta: "IROS 2026 · Dec. 2025 – Mar. 2026",
       description:
         "Designed a visual-linguistic Chain-of-Thought paradigm endowing VLA models with both low-level spatial perception and high-level logical planning, using parallel single-step inference to bypass slow autoregressive CoT decoding.",
       tags: ["VLA", "Parallel CoT", "Embodied AI"],
-      links: [],
+      links: [{ label: "Project Page", url: "https://livfour.github.io/DualCoT-VLA/" }],
     },
     {
-      title: "Dynamic 3D Scene Generation from Sparse Views",
-      meta: "Research Assistant, HKUST(GZ) · Supervised by Prof. Haoang Li · Feb. 2024 – Jul. 2025",
+      title:
+        "SCSV: Spatial-Temporal Consistent Dynamic 3D Scene Generation from Sparse Views",
+      url: "https://ieeexplore.ieee.org/document/11433509/",
+      meta: "IEEE TIP · Feb. 2024 – Jul. 2025",
       description:
         "Investigated spatio-temporal consistent dynamic 3D scene reconstruction and novel-view video rendering from highly sparse image inputs with limited geometry and motion cues.",
       tags: ["Dynamic 3D", "Sparse Views", "Novel View Synthesis"],
-      links: [],
+      links: [
+        {
+          label: "IEEE TIP",
+          url: "https://ieeexplore.ieee.org/document/11433509/",
+        },
+      ],
     },
     {
-      title: "LiDAR-Inertial-Visual Odometry & Gaussian Mapping",
-      meta: "Collaboration with HKU MARS · Advised by Dr. Chunran Zheng · Aug. 2023 – Jan. 2024",
+      title:
+        "LIV-GaussMap: LiDAR-Inertial-Visual Fusion for Real-Time 3D Radiance Field Map Rendering",
+      url: "https://ieeexplore.ieee.org/document/10529285/",
+      meta: "IEEE RA-L 2024 · Aug. 2023 – Jan. 2024",
       description:
         "Built a Gaussian mapping pipeline leveraging high-precision colored point clouds and plane normals from LIV odometry without COLMAP, and contributed to testing and open-sourcing an integrated handheld 3D reconstruction system.",
       tags: ["3DGS", "LIV Odometry", "3D Mapping"],
-      links: [],
+      links: [
+        {
+          label: "IEEE RA-L",
+          url: "https://ieeexplore.ieee.org/document/10529285/",
+        },
+        {
+          label: "GitHub",
+          url: "https://github.com/sheng00125/LIV-GaussMap",
+        },
+      ],
     },
     {
       title: "IVFC Autonomous Driving SLAM",
-      meta: "SLAM Leader · National Intelligent Vehicle Future Challenge · Feb. 2024 – Jun. 2024",
+      meta: "SLAM Leader · Feb. 2024 – Jun. 2024",
       description:
-        "Developed the SLAM system for the 'Discovery' autonomous vehicle, achieving over 10 km urban mapping in Changshu and stable localization throughout a two-hour GPS-denied autonomous driving mission.",
+        "Developed the SLAM system for the 'Discovery' autonomous vehicle, achieving over 10 km urban mapping in Changshu and stable localization throughout a two-hour GPS-denied autonomous driving mission, winning First Prize (6th in China).",
       tags: ["SLAM", "Autonomous Driving", "Localization"],
       links: [],
     },
     {
       title: "ROBOCON Multi-Robot Control Systems",
-      meta: "Software Leader · 19th China University Robot Competition · Aug. 2019 – Oct. 2020",
+      meta: "Software Leader · Aug. 2019 – Oct. 2020",
       description:
         "Architected and debugged full-stack control software across three national robotics competitions, coordinating two collaborative robots to achieve First Prize (3rd in China).",
       tags: ["Robotics", "Control Systems", "C++"],
@@ -122,7 +208,7 @@ window.SITE_DATA = {
     {
       org: "The Hong Kong University of Science and Technology (Guangzhou)",
       role: "Ph.D. in Robotics and Autonomous Systems",
-      detail: "Research Focus: Embodied Pre-training on Generalist Foundation Models · Supervised by Prof. Haoang Li",
+      detail: "Research Focus: Embodied Pre-training on Generalist Intelligence · Supervised by Prof. Haoang Li",
       period: "Spring 2026 – Sep 2029",
       location: "Guangzhou, China",
     },

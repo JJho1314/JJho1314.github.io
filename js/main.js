@@ -191,6 +191,7 @@
     const filterContainer = document.getElementById("pub-filters");
     const placeholderEl = document.getElementById("pub-placeholder");
     const listEl = document.getElementById("pub-list");
+    const navLink = document.querySelector('.site-nav a[href="#publications"]');
 
     if (items.length === 0) {
       filterContainer.classList.add("hidden");
@@ -201,6 +202,7 @@
         placeholderEl.classList.remove("hidden");
       } else {
         section.classList.add("hidden");
+        if (navLink) navLink.classList.add("hidden");
       }
       return;
     }
@@ -394,11 +396,18 @@
           .map((t) => `<span class="project-tag">${escapeHtml(t)}</span>`)
           .join("");
 
+        const titleUrl =
+          proj.url || (proj.links && proj.links.length > 0 ? proj.links[0].url : "");
+        const titleHtml =
+          titleUrl && !titleUrl.startsWith("#")
+            ? `<a href="${escapeHtml(titleUrl)}" target="_blank" rel="noopener noreferrer">${escapeHtml(proj.title)}</a>`
+            : escapeHtml(proj.title);
+
         return `
           <article class="project-card">
             <div>
               <div class="project-top">
-                <h3 class="project-title">${escapeHtml(proj.title)}</h3>
+                <h3 class="project-title">${titleHtml}</h3>
                 ${linksHtml ? `<div class="project-links">${linksHtml}</div>` : ""}
               </div>
               ${metaHtml}

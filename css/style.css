@@ -686,6 +686,14 @@ img {
   color: var(--text-primary);
 }
 
+.project-title a {
+  color: inherit;
+}
+
+.project-title a:hover {
+  color: var(--accent);
+}
+
 .project-meta {
   font-size: 0.8rem;
   color: var(--text-muted);
