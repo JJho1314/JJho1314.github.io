@@ -457,9 +457,11 @@
     const honors = data.honors || [];
     const skills = data.skills || [];
     const section = document.getElementById("honors");
+    const navLink = document.querySelector('.site-nav a[href="#honors"]');
 
     if (honors.length === 0 && skills.length === 0) {
       section.classList.add("hidden");
+      if (navLink) navLink.classList.add("hidden");
       return;
     }
 
@@ -555,6 +557,13 @@
   renderEducationAndExperience();
   renderHonorsAndSkills();
   renderFooter();
+
+  // Remove bottom border from the last visible section to avoid double line above footer
+  const visibleSections = document.querySelectorAll("main .section:not(.hidden)");
+  if (visibleSections.length > 0) {
+    visibleSections[visibleSections.length - 1].classList.add("is-last-section");
+  }
+
   initThemeToggle();
   initScrollSpy();
 })();

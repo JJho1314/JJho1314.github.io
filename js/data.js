@@ -161,25 +161,9 @@ window.SITE_DATA = {
     },
   ],
 
-  honors: [
-    "First Prize, The National Intelligent Vehicle Future Challenge (IVFC) — Nov 2023",
-    "Third Prize, The 20th China University Robot Competition (ROBOCON) — Aug 2021",
-    "Second Prize, China University Robot Competition (ROBOCON) Quadruped Robot Competition — Oct 2020",
-    "First Prize (3rd in China), The 19th China University Robot Competition (ROBOCON) — Oct 2020",
-  ],
+  honors: [],
 
-  skills: [
-    { label: "Languages", value: "Python, C++" },
-    {
-      label: "Frameworks & Tools",
-      value: "PyTorch, Hugging Face Transformers, DeepSpeed, vLLM",
-    },
-    {
-      label: "Research Areas",
-      value: "Embodied Pre-training, General-Purpose Foundation Models, VLA, World Models, 3D Vision & SLAM",
-    },
-    { label: "English", value: "IELTS 6.5 (6.0)" },
-  ],
+  skills: [],
 
   footer: {
     lastUpdated: "December 2026",

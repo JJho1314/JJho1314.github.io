@@ -215,7 +215,8 @@ img {
   border-bottom: 1px solid var(--border);
 }
 
-.section:last-of-type {
+.section:last-of-type,
+.section.is-last-section {
   border-bottom: none;
 }
 
