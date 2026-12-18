@@ -15,12 +15,12 @@ window.SITE_DATA = {
     email: "jhe724@connect.hkust-gz.edu.cn",
     bio: [
       'I am a Ph.D. student in Robotics and Autonomous Systems at <a href="https://www.hkust-gz.edu.cn/" target="_blank" rel="noopener">The Hong Kong University of Science and Technology (Guangzhou)</a>, supervised by Prof. Haoang Li. Previously, I received my Master\'s degree in Electronic Information from the College of Artificial Intelligence at <a href="https://www.xjtu.edu.cn/" target="_blank" rel="noopener">Xi\'an Jiaotong University</a> (top 3%) and my Bachelor\'s degree in Automation from <a href="https://www.gdut.edu.cn/" target="_blank" rel="noopener">Guangdong University of Technology</a> (top 5%).',
-      "My current research focuses on <strong>embodied pre-training grounded in general intelligence</strong>—building upon general-purpose foundation models to enable scalable embodied perception, reasoning, and control. Previously, I also worked extensively on 3D reconstruction, 3D Gaussian Splatting, and multi-sensor robotic SLAM, including collaborations with HKU MARS Lab and algorithm internships at Meituan and SenseTime.",
-      "I welcome discussions and collaborations on embodied pre-training, foundation models, and robotics—feel free to reach out via email.",
+      "My current research focuses on <strong>embodied pre-training built upon generalist foundation models</strong>—transferring general-purpose multimodal intelligence to scalable robotic perception, reasoning, and control. Previously, I also worked extensively on 3D reconstruction, 3D Gaussian Splatting, and multi-sensor robotic SLAM, including collaborations with HKU MARS Lab and algorithm internships at Meituan and SenseTime.",
+      "I welcome discussions and collaborations on embodied pre-training, generalist foundation models, and robotics—feel free to reach out via email.",
     ],
     interests: [
       "Embodied Pre-training",
-      "General-Purpose Foundation Models",
+      "Generalist Foundation Models",
       "VLA",
       "World Models",
     ],
@@ -41,7 +41,7 @@ window.SITE_DATA = {
       /*
       {
         date: "2026-02",
-        text: "Started my Ph.D. in Robotics and Autonomous Systems at <strong>HKUST(GZ)</strong>, focusing on embodied pre-training grounded in general intelligence.",
+        text: "Started my Ph.D. in Robotics and Autonomous Systems at <strong>HKUST(GZ)</strong>, focusing on embodied pre-training on generalist foundation models.",
       },
       */
     ],
@@ -122,7 +122,7 @@ window.SITE_DATA = {
     {
       org: "The Hong Kong University of Science and Technology (Guangzhou)",
       role: "Ph.D. in Robotics and Autonomous Systems",
-      detail: "Research Focus: Embodied Pre-training Grounded in General Intelligence · Supervised by Prof. Haoang Li",
+      detail: "Research Focus: Embodied Pre-training on Generalist Foundation Models · Supervised by Prof. Haoang Li",
       period: "Spring 2026 – Sep 2029",
       location: "Guangzhou, China",
     },
