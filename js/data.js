@@ -11,7 +11,7 @@ window.SITE_DATA = {
     role: "Ph.D. Student in Robotics and Autonomous Systems",
     affiliation:
       "The Hong Kong University of Science and Technology (Guangzhou)",
-    avatar: "assets/avatar.jpg",
+    avatar: "assets/avatar.jpg?v=2",
     email: "jhe724@connect.hkust-gz.edu.cn",
     bio: [
       'I am a Ph.D. student in Robotics and Autonomous Systems at <a href="https://www.hkust-gz.edu.cn/" target="_blank" rel="noopener">The Hong Kong University of Science and Technology (Guangzhou)</a>, supervised by Prof. Haoang Li. Previously, I received my Master\'s degree in Electronic Information from the College of Artificial Intelligence at <a href="https://www.xjtu.edu.cn/" target="_blank" rel="noopener">Xi\'an Jiaotong University</a> (top 3%) and my Bachelor\'s degree in Automation from <a href="https://www.gdut.edu.cn/" target="_blank" rel="noopener">Guangdong University of Technology</a> (top 5%).',
