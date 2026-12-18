@@ -101,10 +101,10 @@ window.SITE_DATA = {
       title:
         "SG-WAM: Text-Grounded and Spatial-Aware Semantic Guidance for World-Action Models",
       authors: [
-        "Junjie He",
-        "Junfeng Li",
-        "Zhide Zhong",
-        "Haodong Yan",
+        "Junjie He*",
+        "Junfeng Li*",
+        "Zhide Zhong*",
+        "Haodong Yan*",
         "Ruixin Li",
         "et al.",
       ],
