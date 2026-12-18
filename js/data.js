@@ -156,34 +156,18 @@ window.SITE_DATA = {
 
   experience: [
     {
-      org: "The Hong Kong University of Science and Technology (Guangzhou)",
-      role: "Research Assistant (Supervised by Prof. Haoang Li)",
-      detail:
-        "Worked on dynamic 3D scene generation from sparse views and motion-aware reconstruction.",
-      period: "Feb 2024 – Jul 2025",
-      location: "Guangzhou, China",
-    },
-    {
       org: "Meituan",
       role: "3D Reconstruction Algorithm Intern",
       detail:
-        "Developed a hierarchical 3DGS framework with Level-of-Detail (LoD) support and block-wise training for large-scale real-time rendering, plus SAM-based dynamic object masking for UAV 3D reconstruction.",
+        "Focused on large-scale UAV 3D reconstruction with hierarchical 3D Gaussian Splatting.",
       period: "May 2024 – Jul 2024",
       location: "Shenzhen, China",
-    },
-    {
-      org: "HKU MARS Lab (Online Collaboration)",
-      role: "Collaborating Researcher (Advised by Dr. Chunran Zheng)",
-      detail:
-        "Worked on LiDAR-Inertial-Visual Gaussian mapping and open-source handheld 3D reconstruction testing.",
-      period: "Aug 2023 – Jan 2024",
-      location: "Remote",
     },
     {
       org: "SenseTime",
       role: "Computer Vision Algorithm Intern",
       detail:
-        "Maintained the Python/C++ visual pipeline for a chess-playing robot (board localization, segmentation, piece detection) and implemented INT8 quantization deployment on the RV1126 edge platform.",
+        "Focused on computer vision perception and edge deployment for robotic chess systems.",
       period: "Dec 2021 – Jul 2022",
       location: "Shenzhen, China",
     },
