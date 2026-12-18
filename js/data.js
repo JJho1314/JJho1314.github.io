@@ -73,6 +73,7 @@ window.SITE_DATA = {
     {
       title:
         "EvoMem-VLA: State-Evolution Memory for Long-Horizon Robot Manipulation",
+      authors: ["Yuheng Na*", "Zhide Zhong*", "Junjie He*", "Junfeng Li*", "et al."],
       url: "https://yuhengna.github.io/EvoMem-VLA/",
       meta: "arXiv 2026 · Oct. 2026",
       description:
@@ -92,6 +93,7 @@ window.SITE_DATA = {
     {
       title:
         "DyPES-VLA: Learning Shared Dynamics Priors and Embodiment-Specific Control for Cross-Embodiment Manipulation",
+      authors: ["Junfeng Li", "Junjie He", "Zhide Zhong", "et al."],
       url: "https://livfour.github.io/DyPES-VLA_RELEASE/",
       meta: "arXiv 2026 · Aug. 2026",
       description:
@@ -111,8 +113,9 @@ window.SITE_DATA = {
     {
       title:
         "Robust-WAM: Bridging Generative Pretraining and Semantic Foresight in World-Action Models",
+      authors: ["Haodong Yan*", "Junfeng Li*", "Junjie He*", "et al."],
       url: "https://haodong-yan.github.io/robust-wam-project-page/",
-      meta: "arXiv 2026 · Aug. 2026",
+      meta: "AAAI 2027 · Aug. 2026",
       description:
         "Proposed a lightweight alignment method bridging video generative pretraining with appearance-invariant semantic foresight in world-action models, improving robotic manipulation robustness under visual out-of-distribution shifts.",
       tags: ["World-Action Models", "Embodied Pre-training", "OOD Robustness"],
@@ -130,8 +133,9 @@ window.SITE_DATA = {
     {
       title:
         "MobileWAM: Bridging World Action Models to Mobile Manipulation with Chain-of-Foresight",
+      authors: ["Zehua Fan*", "Junjie He*", "Wenxuan Song*", "et al."],
       url: "https://arxiv.org/abs/2608.04657",
-      meta: "arXiv 2026 · Aug. 2026",
+      meta: "AAAI 2027 · Aug. 2026",
       description:
         "Introduced a mixture-of-transformers world action model for whole-body mobile manipulation, pairing a three-expert action head with Chain-of-Foresight supervision while maintaining policy-level inference cost.",
       tags: ["World-Action Models", "Mobile Manipulation", "Chain-of-Foresight"],
@@ -145,6 +149,7 @@ window.SITE_DATA = {
     {
       title:
         "DualCoT-VLA: Visual-Linguistic Chain of Thought via Parallel Reasoning for Vision-Language-Action Models",
+      authors: ["Zhide Zhong*", "Junfeng Li*", "Junjie He*", "et al."],
       url: "https://livfour.github.io/DualCoT-VLA/",
       meta: "IROS 2026 · Dec. 2025 – Mar. 2026",
       description:
@@ -155,6 +160,7 @@ window.SITE_DATA = {
     {
       title:
         "SCSV: Spatial-Temporal Consistent Dynamic 3D Scene Generation from Sparse Views",
+      authors: ["Junfeng Li*", "Junjie He*", "Wenjie Liu*", "et al."],
       url: "https://ieeexplore.ieee.org/document/11433509/",
       meta: "IEEE TIP · Feb. 2024 – Jul. 2025",
       description:
@@ -170,6 +176,7 @@ window.SITE_DATA = {
     {
       title:
         "LIV-GaussMap: LiDAR-Inertial-Visual Fusion for Real-Time 3D Radiance Field Map Rendering",
+      authors: ["Sheng Hong*", "Junjie He*", "Xinhu Zheng", "et al."],
       url: "https://ieeexplore.ieee.org/document/10529285/",
       meta: "IEEE RA-L 2024 · Aug. 2023 – Jan. 2024",
       description:

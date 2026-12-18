@@ -375,6 +375,41 @@
       return;
     }
 
+    const selfName = (
+      (data.publications && data.publications.selfName) ||
+      (data.profile && data.profile.name) ||
+      ""
+    ).trim();
+
+    const hasEqualContrib = projects.some((p) =>
+      (p.authors || []).some((a) => a.includes("*"))
+    );
+    const noteEl = document.getElementById("projects-note");
+    if (noteEl) {
+      if (hasEqualContrib) {
+        noteEl.textContent = "* indicates equal contribution.";
+        noteEl.classList.remove("hidden");
+      } else {
+        noteEl.classList.add("hidden");
+      }
+    }
+
+    function formatProjectAuthors(authors) {
+      return (authors || [])
+        .map((author) => {
+          if (author.toLowerCase() === "et al.") {
+            return '<span class="author-etal">et al.</span>';
+          }
+          const clean = author.replace(/[*†‡]/g, "").trim();
+          const escaped = escapeHtml(author);
+          if (selfName && clean.toLowerCase() === selfName.toLowerCase()) {
+            return `<span class="author-self">${escaped}</span>`;
+          }
+          return escaped;
+        })
+        .join(", ");
+    }
+
     const gridEl = document.getElementById("project-grid");
     gridEl.innerHTML = projects
       .map((proj) => {
@@ -387,6 +422,11 @@
             return `<a href="${escapeHtml(l.url)}"${attrs}>${escapeHtml(l.label)}</a>`;
           })
           .join("");
+
+        const authorsHtml =
+          proj.authors && proj.authors.length > 0
+            ? `<div class="project-authors">${formatProjectAuthors(proj.authors)}</div>`
+            : "";
 
         const metaHtml = proj.meta
           ? `<div class="project-meta">${escapeHtml(proj.meta)}</div>`
@@ -410,6 +450,7 @@
                 <h3 class="project-title">${titleHtml}</h3>
                 ${linksHtml ? `<div class="project-links">${linksHtml}</div>` : ""}
               </div>
+              ${authorsHtml}
               ${metaHtml}
               <p class="project-desc">${escapeHtml(proj.description)}</p>
             </div>

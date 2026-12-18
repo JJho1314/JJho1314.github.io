@@ -700,6 +700,26 @@ img {
   margin-bottom: 8px;
 }
 
+.project-authors {
+  font-size: 0.86rem;
+  color: var(--text-secondary);
+  line-height: 1.5;
+  margin-bottom: 3px;
+}
+
+.project-authors .author-self {
+  color: var(--text-primary);
+  font-weight: 600;
+  text-decoration: underline;
+  text-decoration-color: var(--border-strong);
+  text-underline-offset: 2px;
+}
+
+.project-authors .author-etal {
+  font-style: italic;
+  color: var(--text-muted);
+}
+
 .project-links {
   display: inline-flex;
   align-items: center;
