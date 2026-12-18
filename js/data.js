@@ -93,7 +93,7 @@ window.SITE_DATA = {
     {
       title:
         "DyPES-VLA: Learning Shared Dynamics Priors and Embodiment-Specific Control for Cross-Embodiment Manipulation",
-      authors: ["Junfeng Li", "Junjie He", "Zhide Zhong", "et al."],
+      authors: ["Junfeng Li*", "Junjie He*", "Zhide Zhong*", "Yangyang Zheng*", "et al."],
       url: "https://livfour.github.io/DyPES-VLA_RELEASE/",
       meta: "arXiv 2026 · Aug. 2026",
       description:
