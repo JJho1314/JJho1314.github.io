@@ -35,27 +35,15 @@ window.SITE_DATA = {
 
   news: {
     initialVisible: 5,
+    // Leave empty to hide the News section (and its nav link) automatically.
+    // Uncomment items below whenever you want to enable News:
     items: [
+      /*
       {
         date: "2026-02",
         text: "Started my Ph.D. in Robotics and Autonomous Systems at <strong>HKUST(GZ)</strong>, focusing on embodied pre-training grounded in general intelligence.",
       },
-      {
-        date: "2025-06",
-        text: "Graduated from <strong>Xi'an Jiaotong University</strong> with a Master's degree in Electronic Information (GPA 4.0/5.0, Top 3%).",
-      },
-      {
-        date: "2024-05",
-        text: "Joined <strong>Meituan</strong> (Shenzhen) as a 3D Reconstruction Algorithm Intern.",
-      },
-      {
-        date: "2024-02",
-        text: "Joined <strong>HKUST(GZ)</strong> as a Research Assistant under Prof. Haoang Li, working on dynamic 3D scene generation.",
-      },
-      {
-        date: "2023-11",
-        text: "Awarded <strong>First Prize</strong> at the National Intelligent Vehicle Future Challenge (IVFC).",
-      },
+      */
     ],
   },
 

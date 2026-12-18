@@ -140,8 +140,10 @@
     const newsData = data.news || { items: [] };
     const items = newsData.items || [];
     const section = document.getElementById("news");
+    const navLink = document.querySelector('.site-nav a[href="#news"]');
     if (items.length === 0) {
       section.classList.add("hidden");
+      if (navLink) navLink.classList.add("hidden");
       return;
     }
 
