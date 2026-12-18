@@ -99,6 +99,29 @@ window.SITE_DATA = {
     },
     {
       title:
+        "SG-WAM: Text-Grounded and Spatial-Aware Semantic Guidance for World-Action Models",
+      authors: [
+        "Junjie He",
+        "Junfeng Li",
+        "Zhide Zhong",
+        "Haodong Yan",
+        "Ruixin Li",
+        "et al.",
+      ],
+      url: "https://arxiv.org/abs/2608.08839",
+      meta: "arXiv 2026 · Aug. 2026",
+      description:
+        "Proposed a VLM-based semantic planner predicting text-grounded and spatial-aware semantic foresight to guide world-action models, improving instruction-following fidelity and manipulation precision in both video generation and action prediction.",
+      tags: ["World-Action Models", "Semantic Guidance", "VLM Planner"],
+      links: [
+        {
+          label: "arXiv",
+          url: "https://arxiv.org/abs/2608.08839",
+        },
+      ],
+    },
+    {
+      title:
         "DyPES-VLA: Learning Shared Dynamics Priors and Embodiment-Specific Control for Cross-Embodiment Manipulation",
       authors: [
         "Junfeng Li*",
